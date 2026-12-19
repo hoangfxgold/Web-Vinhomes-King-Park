@@ -1,0 +1,6 @@
+{
+  "name": "Vinhomes King Park",
+  "description": "Landing page dự án Vinhomes King Park Bắc Ninh tích hợp mặt bằng, bảng giá, tiện ích ven sông Cầu, form đăng ký tư vấn và trình chỉnh sửa nội dung, hình ảnh, video trực tiếp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
